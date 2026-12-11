@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "inner_middle_ear",
+  "tissue_profile": "sensory",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6213,
+      0.5583,
+      0.4779
+    ],
+    "p10_srgb": [
+      0.1451,
+      0.1451,
+      0.1451
+    ],
+    "p90_srgb": [
+      0.851,
+      0.8078,
+      0.7294
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1702,
+    "deoxyhemoglobin_fraction": 0.0352,
+    "bilirubin_biliverdin_fraction": 0.0174,
+    "hydroxyapatite_mineral_fraction": 0.0614,
+    "melanin_lipofuscin_fraction": 0.1326,
+    "water_collagen_scattering_fraction": 0.4367
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}
